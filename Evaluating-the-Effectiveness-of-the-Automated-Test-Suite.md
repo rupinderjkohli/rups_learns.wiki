@@ -1,0 +1,1 @@
+Automated testing tools are the friends of the testers.
