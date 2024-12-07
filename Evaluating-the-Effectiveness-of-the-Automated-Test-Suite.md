@@ -29,7 +29,9 @@ The **Confusion Matrix** is a powerful tool for evaluating the performance of a 
 * Tests that failed but no defect exists
 * Tests that passed despite the existence of a defect
 * Tests that passed with no defect
+
 Based on these data points, we can calculate several important metrics:
+
 * Accuracy of the test suite
 * Precision
 * Recall (Sensitivity)
