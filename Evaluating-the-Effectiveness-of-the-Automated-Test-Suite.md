@@ -37,3 +37,5 @@ Based on these data points, we can calculate several important metrics:
 * Recall (Sensitivity)
 
 These metrics provide a comprehensive understanding of how well the automated test suite is performing, allowing teams to fine-tune their testing strategies and improve software quality.
+
+Part-II: Develop the Confusion Matrix for the test suite (to be published)
