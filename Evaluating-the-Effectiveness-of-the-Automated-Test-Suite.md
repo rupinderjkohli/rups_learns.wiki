@@ -21,16 +21,17 @@ Over the years, the testing community has developed methods to assess the utilit
 
 By consistently evaluating these metrics, teams can ensure that their test suites remain effective, reliable, and aligned with the goal of delivering high-quality software.
 
-With the advent of AI getting ingrained into the corporate world, would like to introduce the another tool to evaluate the effectiveness of the automated test suite - "**The Confusion Matrix**".
+As AI becomes increasingly embedded in the corporate world, I’d like to introduce another valuable tool for evaluating the effectiveness of automated test suites: **The Confusion Matrix**.
 
-**The Confusion Matrix** is a powerful tool used for evaluating the performance of the test suite (functional or automated) by evaluating the tests that identifies the bug (true positive test) versus unnecessary failures (false positives) or missed defects (false negatives).
-The key data points that need to be identified are - 
-- the tests that flagged a defect
-- the tests failed but no defect exists
-- the tests passed even though defect exists 
-- the tests passed but no defect exists
+The **Confusion Matrix** is a powerful tool for evaluating the performance of a test suite (whether functional or automated). It helps differentiate between tests that correctly identify defects (true positives) and those that result in unnecessary failures (false positives) or missed defects (false negatives). The key data points to identify are:
 
-Based on the above data points, we can calculate the following metrics - 
-- Accuracy of the test suite
-- Precision
-- Recall (Sensitivity)
+* Tests that flagged a defect
+* Tests that failed but no defect exists
+* Tests that passed despite the existence of a defect
+* Tests that passed with no defect
+Based on these data points, we can calculate several important metrics:
+* Accuracy of the test suite
+* Precision
+* Recall (Sensitivity)
+
+These metrics provide a comprehensive understanding of how well the automated test suite is performing, allowing teams to fine-tune their testing strategies and improve software quality.
