@@ -10,4 +10,5 @@ Keep watching this space of the insights
 
 
 [Software Testing - with or without Tools](https://github.com/rupinderjkohli/rups_learns/wiki/Software-Testing-with-or-without-Tools)
+
 [Evaluating the Effectiveness of the Automated Test Suite](https://github.com/rupinderjkohli/rups_learns/wiki/Evaluating-the-Effectiveness-of-the-Automated-Test-Suite)
