@@ -20,3 +20,17 @@ Over the years, the testing community has developed methods to assess the utilit
 * Tracking the number of high and medium severity defects identified by the test suite and subsequently addressed in immediate releases.
 
 By consistently evaluating these metrics, teams can ensure that their test suites remain effective, reliable, and aligned with the goal of delivering high-quality software.
+
+With the advent of AI getting ingrained into the corporate world, would like to introduce the another tool to evaluate the effectiveness of the automated test suite - "**The Confusion Matrix**".
+
+**The Confusion Matrix** is a powerful tool used for evaluating the performance of the test suite (functional or automated) by evaluating the tests that identifies the bug (true positive test) versus unnecessary failures (false positives) or missed defects (false negatives).
+The key data points that need to be identified are - 
+- the tests that flagged a defect
+- the tests failed but no defect exists
+- the tests passed even though defect exists 
+- the tests passed but no defect exists
+
+Based on the above data points, we can calculate the following metrics - 
+- Accuracy of the test suite
+- Precision
+- Recall (Sensitivity)
