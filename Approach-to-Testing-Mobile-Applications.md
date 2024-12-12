@@ -27,7 +27,7 @@ For comprehensive validation, it is recommended to follow these techniques:
 * Validate app behavior under low storage conditions.
 * Reinstallation testing to ensure no residual data conflicts.
 
-** Platform-Specific Testing**:
+**Platform-Specific Testing**:
 - On iOS: Verify app installation via TestFlight and the App Store.
 - On Android: Test APK sideloading and installation via the Play Store.
 
